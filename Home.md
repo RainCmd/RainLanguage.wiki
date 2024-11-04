@@ -5,4 +5,5 @@ RainLanguage是一种专为游戏开发设计的编程语言，采用了类似Py
 - 平台支持：目前RainLanguage支持Windows、Linux和Android移动平台，为多平台游戏开发提供了灵活性。
 - 开源许可：采用GPLv3.0协议发布，鼓励开源社区的贡献和协作。
 - 游戏引擎集成：RainLanguage可以直接在Unreal Engine中使用，并且为Unity提供了非常完善的适配器，方便开发者将其集成到这两个主流的游戏引擎中。
-- 这些特性使得RainLanguage成为游戏开发者的一个有力工具，特别是在需要高性能和跨平台支持的项目中。
+
+这些特性使得RainLanguage成为游戏开发者的一个有力工具，特别是在需要高性能和跨平台支持的项目中。
