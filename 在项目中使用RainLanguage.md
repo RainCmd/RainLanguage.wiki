@@ -1,1 +1,0 @@
-RainLanguage提供了方便的接口已便于将RainLanguage整合的项目中去
